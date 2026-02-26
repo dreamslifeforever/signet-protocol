@@ -5,15 +5,15 @@ export const PROJECT = {
 };
 
 export const ADDRESSES = {
-  wallet: "",
-  walletShort: "pending",
-  treasury: "",
-  treasuryShort: "pending",
-  multisig: "",
-  multisigShort: "pending",
+  wallet: "5iMz9fzACax1qiM7iiCGbKyqbee4xhjzhgC2c8iDijU6",
+  walletShort: "5iMz…ijU6",
+  treasury: "FzCckiwqDzo2viF8A7w4cck31PUbZ7LmTA8DdM2GZr3V",
+  treasuryShort: "FzCc…Zr3V",
+  multisig: "9EkNGVvJd9WLYQVrrdGMs41hFRgwG1qPs6MFbCJWjC2w",
+  multisigShort: "9EkN…jC2w",
   token: "pending",
-  sns: "",
-  uid: "",
+  sns: "colonys.sol",
+  uid: "x0ce2e14b94a61ed4",
 };
 
 export const AGENTS = [
