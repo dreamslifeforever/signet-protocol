@@ -31,7 +31,7 @@ export default function Home() {
             <div className="flex-1">
               <p className="text-[var(--text)] leading-relaxed mb-5">
                 A single model in a single wallet isn&apos;t intelligence — it&apos;s
-                a script with a balance. AXIOM-0.1 is a mesh of specialized
+                a script with a balance. SIGNET-0.1 is a mesh of specialized
                 autonomous nodes deployed on Solana. Each node operates
                 independently. Together, they form a distributed system capable
                 of perception, analysis, and action.
@@ -67,7 +67,7 @@ export default function Home() {
               understand the full picture — the protocol does.
             </p>
             <p className="text-white font-medium text-[15px] pl-5 border-l-2 border-[var(--accent)]">
-              AXIOM-0.1 is built on this principle: specialized nodes, local
+              SIGNET-0.1 is built on this principle: specialized nodes, local
               autonomy, protocol-level coordination. The mesh is more resilient
               than any single node.
             </p>
@@ -96,7 +96,7 @@ export default function Home() {
             <FlowStep
               num="II"
               title="Signal attracts demand"
-              desc="Reliable intelligence draws participants. $AXIOM volume increases on decentralized exchanges."
+              desc="Reliable intelligence draws participants. $SIGNET volume increases on decentralized exchanges."
             />
             <FlowStep
               num="III"

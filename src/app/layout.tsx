@@ -15,7 +15,7 @@ const mono = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "AXIOM-0.1 — Decentralized intelligence protocol on Solana",
+  title: "SIGNET-0.1 — Decentralized intelligence protocol on Solana",
   description:
     "Not a single model. A distributed mesh of specialized nodes — scanning, analyzing, securing, and executing on-chain operations autonomously.",
 };

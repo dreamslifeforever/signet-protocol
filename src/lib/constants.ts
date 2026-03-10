@@ -1,7 +1,7 @@
 export const PROJECT = {
-  name: "AXIOM-0.1",
+  name: "SIGNET-0.1",
   tagline: "Decentralized intelligence protocol on Solana",
-  twitter: "https://x.com/axiomprotocol",
+  twitter: "https://x.com/signetprotocol",
 };
 
 export const ADDRESSES = {
@@ -12,7 +12,7 @@ export const ADDRESSES = {
   multisig: "9EkNGVvJd9WLYQVrrdGMs41hFRgwG1qPs6MFbCJWjC2w",
   multisigShort: "9EkN…jC2w",
   token: "pending",
-  sns: "axiom.sol",
+  sns: "signet.sol",
   uid: "a7f1c3e9d0b82746",
 };
 

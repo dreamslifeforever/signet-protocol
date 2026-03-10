@@ -39,7 +39,7 @@ const entries: Entry[] = [
   {
     label: "Domain",
     value: ADDRESSES.sns || "pending",
-    href: ADDRESSES.sns ? `https://sns.id/domain/axiom` : undefined,
+    href: ADDRESSES.sns ? `https://sns.id/domain/signet` : undefined,
     live: !!ADDRESSES.sns,
   },
   {
