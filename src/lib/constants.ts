@@ -1,7 +1,7 @@
 export const PROJECT = {
   name: "SIGNET-0.1",
   tagline: "Decentralized intelligence protocol on Solana",
-  twitter: "https://x.com/signetprotocol",
+  twitter: "https://x.com/signet01fun",
 };
 
 export const ADDRESSES = {
