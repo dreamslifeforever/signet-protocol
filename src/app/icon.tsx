@@ -8,7 +8,7 @@ export default function Icon() {
     (
       <div
         style={{
-          fontSize: 28,
+          fontSize: 26,
           width: "100%",
           height: "100%",
           display: "flex",
@@ -17,7 +17,7 @@ export default function Icon() {
           background: "transparent",
         }}
       >
-        🐝
+        🔷
       </div>
     ),
     { ...size }

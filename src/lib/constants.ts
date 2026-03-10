@@ -1,7 +1,7 @@
 export const PROJECT = {
-  name: "COLONYS-0.1",
-  tagline: "Autonomous agent swarm on Solana",
-  twitter: "https://x.com/colonysagent",
+  name: "AXIOM-0.1",
+  tagline: "Decentralized intelligence protocol on Solana",
+  twitter: "https://x.com/axiomprotocol",
 };
 
 export const ADDRESSES = {
@@ -12,44 +12,44 @@ export const ADDRESSES = {
   multisig: "9EkNGVvJd9WLYQVrrdGMs41hFRgwG1qPs6MFbCJWjC2w",
   multisigShort: "9EkN…jC2w",
   token: "pending",
-  sns: "colonys.sol",
-  uid: "x0ce2e14b94a61ed4",
+  sns: "axiom.sol",
+  uid: "a7f1c3e9d0b82746",
 };
 
-export const AGENTS = [
+export const NODES = [
   {
-    id: "SCOUT",
-    role: "Data Ingestion",
+    id: "PRISM",
+    role: "Signal Acquisition",
     status: "active" as const,
-    desc: "Continuously scans Solana for new transactions, token launches, liquidity events, and wallet activity. Raw data in, structured events out.",
-    metric: "~500K tx/sec ingested",
+    desc: "Monitors Solana in real-time — new deployments, liquidity shifts, whale movements, and transaction patterns. Converts raw chain data into structured event streams.",
+    metric: "~480K events/sec",
   },
   {
-    id: "CORTEX",
-    role: "Pattern Analysis",
+    id: "VERTEX",
+    role: "Graph Intelligence",
     status: "active" as const,
-    desc: "Processes events from SCOUT. Clusters wallet behavior, detects anomalies, maps smart money flows, and builds a real-time model of market state.",
-    metric: "Graph analysis engine",
+    desc: "Builds dynamic relationship graphs from PRISM events. Maps wallet clusters, detects coordinated behavior, and scores entities by influence and risk.",
+    metric: "Neural graph engine",
   },
   {
-    id: "SENTINEL",
-    role: "Risk & Security",
+    id: "AEGIS",
+    role: "Threat Detection",
     status: "active" as const,
-    desc: "Monitors the colony's treasury and positions. Flags rug patterns, honeypots, and contract vulnerabilities before capital is deployed.",
-    metric: "24/7 threat scanning",
+    desc: "Pre-screens every opportunity before capital deployment. Scans contract bytecode, simulates transactions, and flags known exploit patterns.",
+    metric: "Real-time auditing",
   },
   {
-    id: "EXECUTOR",
-    role: "Treasury Ops",
+    id: "CONDUIT",
+    role: "Execution Layer",
     status: "standby" as const,
-    desc: "Manages the colony's capital allocation. Executes transactions approved by the swarm consensus — fee claims, reinvestments, agent compute costs.",
-    metric: "Multisig-gated",
+    desc: "Handles all capital movement — fee collection, strategic rebalancing, and node compute funding. Every transaction requires multi-signature consensus.",
+    metric: "Consensus-gated",
   },
   {
-    id: "HERALD",
-    role: "Signal Output",
+    id: "RELAY",
+    role: "Output Distribution",
     status: "standby" as const,
-    desc: "Publishes the colony's intelligence — decoded patterns, risk alerts, market state — as verifiable on-chain attestations and public feeds.",
-    metric: "On-chain publishing",
+    desc: "Broadcasts verified intelligence — risk scores, flow analysis, pattern alerts — as cryptographic attestations to public channels and on-chain feeds.",
+    metric: "Signed broadcasts",
   },
 ];

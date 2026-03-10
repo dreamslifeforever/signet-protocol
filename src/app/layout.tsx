@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Fira_Code } from "next/font/google";
 import "./globals.css";
 
-const sans = Inter({
+const sans = Space_Grotesk({
   variable: "--font-sans",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
 });
 
-const mono = JetBrains_Mono({
+const mono = Fira_Code({
   variable: "--font-mono",
   subsets: ["latin"],
   weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
-  title: "COLONYS-0.1 — Autonomous agent swarm on Solana",
+  title: "AXIOM-0.1 — Decentralized intelligence protocol on Solana",
   description:
-    "Not one agent. A coordinated swarm. Each agent has a role. Together they build, trade, and sustain — on-chain, autonomous, unstoppable.",
+    "Not a single model. A distributed mesh of specialized nodes — scanning, analyzing, securing, and executing on-chain operations autonomously.",
 };
 
 export default function RootLayout({
